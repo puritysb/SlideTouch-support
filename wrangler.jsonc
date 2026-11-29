@@ -1,0 +1,14 @@
+// SlideTouch marketing and support site: static files in docs/, served by Cloudflare at slidetouch.foundby.kr.
+// Deploy: npx wrangler@4 deploy   (GitHub Pages stays up only to redirect old links; see docs/lang-switcher.js)
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "slidetouch-site",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./docs",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [{ "pattern": "slidetouch.foundby.kr", "custom_domain": true }],
+  "workers_dev": false
+}

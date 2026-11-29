@@ -10,11 +10,11 @@
 
 | | English | 한국어 | 日本語 |
 |---|---|---|---|
-| Home | [Landing Page](https://puritysb.github.io/SlideTouch-support/) | [랜딩 페이지](https://puritysb.github.io/SlideTouch-support/ko/) | [ランディング](https://puritysb.github.io/SlideTouch-support/ja/) |
-| Features | [Features](https://puritysb.github.io/SlideTouch-support/features.html) | [기능](https://puritysb.github.io/SlideTouch-support/ko/features.html) | [機能](https://puritysb.github.io/SlideTouch-support/ja/features.html) |
-| Support | [Support & FAQ](https://puritysb.github.io/SlideTouch-support/support.html) | [지원 & FAQ](https://puritysb.github.io/SlideTouch-support/ko/support.html) | [サポート](https://puritysb.github.io/SlideTouch-support/ja/support.html) |
-| Privacy | [Privacy Policy](https://puritysb.github.io/SlideTouch-support/privacy.html) | [개인정보처리방침](https://puritysb.github.io/SlideTouch-support/ko/privacy.html) | [プライバシー](https://puritysb.github.io/SlideTouch-support/ja/privacy.html) |
-| Releases | [Release Notes](https://puritysb.github.io/SlideTouch-support/releases.html) | [릴리즈 노트](https://puritysb.github.io/SlideTouch-support/ko/releases.html) | [リリース](https://puritysb.github.io/SlideTouch-support/ja/releases.html) |
+| Home | [Landing Page](https://slidetouch.foundby.kr/) | [랜딩 페이지](https://slidetouch.foundby.kr/ko/) | [ランディング](https://slidetouch.foundby.kr/ja/) |
+| Features | [Features](https://slidetouch.foundby.kr/features.html) | [기능](https://slidetouch.foundby.kr/ko/features.html) | [機能](https://slidetouch.foundby.kr/ja/features.html) |
+| Support | [Support & FAQ](https://slidetouch.foundby.kr/support.html) | [지원 & FAQ](https://slidetouch.foundby.kr/ko/support.html) | [サポート](https://slidetouch.foundby.kr/ja/support.html) |
+| Privacy | [Privacy Policy](https://slidetouch.foundby.kr/privacy.html) | [개인정보처리방침](https://slidetouch.foundby.kr/ko/privacy.html) | [プライバシー](https://slidetouch.foundby.kr/ja/privacy.html) |
+| Releases | [Release Notes](https://slidetouch.foundby.kr/releases.html) | [릴리즈 노트](https://slidetouch.foundby.kr/ko/releases.html) | [リリース](https://slidetouch.foundby.kr/ja/releases.html) |
 
 ---
 

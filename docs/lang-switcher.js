@@ -2,13 +2,20 @@
 (function() {
     'use strict';
 
+    // The site moved to slidetouch.foundby.kr; send old GitHub Pages visitors to the same page there.
+    if (window.location.hostname.endsWith('github.io')) {
+        const rest = window.location.pathname.replace(/^\/SlideTouch-support/, '') || '/';
+        window.location.replace('https://slidetouch.foundby.kr' + rest + window.location.search + window.location.hash);
+        return;
+    }
+
     const SUPPORTED_LANGS = ['en', 'ko', 'ja'];
     const DEFAULT_LANG = 'en';
     const PAGES = ['', 'features.html', 'support.html', 'privacy.html', 'releases.html'];
 
     function getCurrentLang() {
         const path = window.location.pathname;
-        const basePath = '/SlideTouch-support';
+        const basePath = '';
         let cleanPath = path;
         if (path.startsWith(basePath)) {
             cleanPath = path.substring(basePath.length);
@@ -23,7 +30,7 @@
     }
 
     function getLocalizedPath(targetLang) {
-        const basePath = '/SlideTouch-support';
+        const basePath = '';
         const path = window.location.pathname;
 
         let page = '';

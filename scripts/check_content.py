@@ -21,7 +21,7 @@ class Page(HTMLParser):
             u = urlparse(a.get(attr, ''))
             if u.scheme or u.netloc or not u.path:
                 continue
-            target = Path('docs') / unquote(u.path.removeprefix('/SlideTouch-support/')) if u.path.startswith('/SlideTouch-support/') else self.path.parent / unquote(u.path)
+            target = Path('docs') / unquote(u.path.removeprefix('/')) if u.path.startswith('/') else self.path.parent / unquote(u.path)
             assert target.exists(), (self.path, 'missing path', target)
             if u.fragment:
                 self.links.append((target / 'index.html' if target.is_dir() else target, unquote(u.fragment)))
@@ -40,7 +40,7 @@ for locale, copy in content.items():
         if name != 'privacy':
             assert copy['status'] in ''.join(page.text), (p, 'release status drift')
         if name == 'releases':
-            assert {'v1.2.0', 'v1.1.0', 'v1.0'} <= page.ids, p
+            assert {'v2.0.0', 'v1.2.0', 'v1.1.0', 'v1.0'} <= page.ids, p
         for target, fragment in page.links:
             linked = Page(target)
             linked.feed(target.read_text())

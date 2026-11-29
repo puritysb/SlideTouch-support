@@ -4,10 +4,10 @@
     "features": "Features",
     "support": "Support",
     "history": "Updates and version history",
-    "checked": "Status checked September 13, 2026",
-    "pending": "1.2.0 · Awaiting App Review",
+    "checked": "Status checked November 29, 2026",
+    "pending": "2.0.0 · Submitted for App Review",
     "available": "1.1.0 · Released",
-    "status": "Version 1.1.0 is released. Version 1.2.0 was submitted on September 13, 2026 and is awaiting App Review. The 1.2 demos show the submitted version; those changes become available after release.",
+    "status": "Version 1.2.0 is available on the App Store. Version 2.0.0 adds Advanced AI edits and five more interface languages; it was submitted on November 29, 2026 and becomes available after App Review.",
     "releaseLink": "See version details",
     "store": "View on the App Store",
     "new": [
@@ -49,6 +49,10 @@
       [
         "Export for your next step",
         "Save an edited PDF, PNG/JPEG images, MP4 slideshow or animated GIF. In 1.2, use File > Export PDF or Command-Shift-E. Finish the current text edit before exporting."
+      ],
+      [
+        "Advanced AI for hard photos",
+        "For complex photo backgrounds, choose Advanced AI in Compare & Refine. An OpenAI image model repaints the selected area, usually in about one to two minutes. You get 5 free credits each week during launch; on-device restoration stays free and unlimited."
       ]
     ],
     "legacy": "Screenshot from an earlier version; the 1.2 toolbar and labels differ.",
@@ -61,9 +65,10 @@
     "demo": "Watch the 1.2 workflow in five languages",
     "requirements": "System requirements",
     "req": [
-      "macOS 15.1 or later",
+      "macOS 27 or later",
       "Apple Silicon Mac (M1 or later); Intel Macs are not supported",
-      "8 GB RAM or more recommended"
+      "8 GB RAM or more recommended",
+      "Advanced AI edits need an internet connection"
     ],
     "faq": "Common questions",
     "qa": [
@@ -89,11 +94,15 @@
       ],
       [
         "Which languages are supported?",
-        "The 1.1 interface supports English, Korean and Japanese. Version 1.2 adds Simplified and Traditional Chinese. OCR language choices are separate from the interface language and depend on Apple Vision and macOS."
+        "Version 2.0 supports English, Korean, Japanese, Simplified and Traditional Chinese, German, French, Spanish, Italian and Brazilian Portuguese. OCR language choices are separate from the interface language and depend on Apple Vision and macOS."
       ],
       [
         "Does the app need the internet?",
-        "Document OCR and image processing run locally. Downloads, updates, optional Apple purchases and external support links use the internet."
+        "Document OCR and standard restoration run locally. Advanced AI edits, downloads, updates, optional Apple purchases and external support links use the internet."
+      ],
+      [
+        "What is Advanced AI and what does it send?",
+        "Advanced AI is an optional restoration mode for complex photo backgrounds. When you choose it and agree, SlideTouch sends only an image crop around the selected text, a mask and your App Store app-transaction record to our relay, which forwards the image to OpenAI. Your PDF, recognised text and file names are not sent. Each edit uses 1 of your 5 free weekly credits; the free offer is temporary."
       ],
       [
         "Why is memory use high?",
@@ -110,19 +119,36 @@
     ],
     "contact": "Get help",
     "contactBody": "Report a bug on GitHub or contact the developer by email. Include your app version, macOS version, Mac chip, steps to reproduce, and export format. Remove private information from screenshots and sample files. GitHub issues are public.",
-    "privacyIntro": "Document processing stays on your Mac. Optional purchases use Apple services.",
-    "privacyMeta": "SlideTouch processes documents on your Mac. Learn about optional Apple purchases and information you choose to share with support.",
-    "supportPrivacy": "If you contact support by email or GitHub, the message and any files you choose to share are sent through that service. Remove confidential document content before sending. This is separate from on-device document processing."
+    "privacyIntro": "Document processing stays on your Mac unless you choose Advanced AI. Optional purchases use Apple services.",
+    "privacyMeta": "SlideTouch processes documents on your Mac. Learn what optional Advanced AI edits send, how Apple purchases work and what you share with support.",
+    "supportPrivacy": "If you contact support by email or GitHub, the message and any files you choose to share are sent through that service. Remove confidential document content before sending. This is separate from on-device document processing.",
+    "released12": "1.2.0 · Released",
+    "v2": [
+      "Advanced AI (optional): repaint text on complex photo backgrounds with an OpenAI image model. Only the selected edit area is sent, and only after you choose Advanced AI and agree.",
+      "Launch offer: 5 free Advanced AI credits every week (1 credit per edit, resets Monday 00:00 UTC). The free offer is temporary and may change or end.",
+      "New interface languages: German, French, Spanish, Italian and Brazilian Portuguese.",
+      "On first launch, OCR languages follow your system language. Adds Finnish, Hindi and Marathi recognition.",
+      "Requires macOS 27 or later on an Apple Silicon Mac."
+    ],
+    "cloudPrivacy": [
+      "Advanced AI (optional, version 2.0): only when you choose Advanced AI and agree, the app sends an image crop around the selected area, a mask of the area to repaint and your App Store app-transaction record to our relay at slidetouch-cloud.foundby.kr (Cloudflare). The relay verifies the record with Apple, keeps only a keyed hash of the transaction ID, the week and a usage count to enforce the weekly limit, and forwards the image and mask to OpenAI for editing. Your full document, recognised text and file names are not sent. The relay does not store or log images or IP addresses.",
+      "OpenAI processes the image under its API terms and privacy policy and may retain API data for a limited period for abuse monitoring; it does not use API data to train its models by default. The returned image is shown for review and is applied only if you choose to. On-device restoration remains available without sending anything."
+    ],
+    "aiCaption": "Store image built from actual engine output · 2.0",
+    "aiCard": [
+      "Advanced AI for hard photos",
+      "For complex photo backgrounds, choose Advanced AI in Compare & Refine. An OpenAI image model repaints the selected area, usually in about one to two minutes. You get 5 free credits each week during launch; on-device restoration stays free and unlimited."
+    ]
   },
   "ko": {
     "releases": "릴리즈 노트",
     "features": "기능",
     "support": "지원",
     "history": "업데이트와 버전별 변경 사항",
-    "checked": "2026년 9월 13일 상태 확인",
-    "pending": "1.2.0 · 심사 대기 중",
+    "checked": "2026년 11월 29일 상태 확인",
+    "pending": "2.0.0 · 심사 제출",
     "available": "1.1.0 · 출시됨",
-    "status": "1.1.0은 출시된 버전입니다. 1.2.0은 2026년 9월 13일 심사 제출 후 대기 중입니다. 사이트의 1.2 데모는 제출 버전의 화면이며, 해당 변경 사항은 출시 후 사용할 수 있습니다.",
+    "status": "1.2.0은 App Store에서 받을 수 있습니다. 고급 AI 수정과 UI 언어 5개를 추가한 2.0.0은 2026년 11월 29일 심사에 제출했으며 승인 뒤 제공됩니다.",
     "releaseLink": "버전별 변경 사항 보기",
     "store": "App Store에서 보기",
     "new": [
@@ -164,6 +190,10 @@
       [
         "필요한 형식으로 내보내세요",
         "편집된 PDF, PNG/JPEG 이미지, MP4 슬라이드쇼, GIF로 저장하세요. 1.2에서는 파일 메뉴의 PDF 내보내기 또는 Command-Shift-E를 사용할 수 있습니다. 진행 중인 텍스트 수정은 먼저 마무리하세요."
+      ],
+      [
+        "어려운 사진은 고급 AI로",
+        "복잡한 사진 배경은 비교·보정 창에서 고급 AI를 고르세요. OpenAI 이미지 모델이 선택 영역을 다시 그리며 보통 1~2분 걸립니다. 출시 기간에는 매주 5크레딧이 무료이고, 기기 내 복원은 계속 무료·무제한입니다."
       ]
     ],
     "legacy": "이전 버전의 화면입니다. 1.2에서는 도구 모음과 이름이 달라집니다.",
@@ -176,9 +206,10 @@
     "demo": "5개 언어로 1.2 편집 과정 보기",
     "requirements": "시스템 요구사항",
     "req": [
-      "macOS 15.1 이상",
+      "macOS 27 이상",
       "Apple Silicon Mac(M1 이상), Intel Mac 미지원",
-      "8GB 이상 메모리 권장"
+      "RAM 8GB 이상 권장",
+      "고급 AI 수정은 인터넷 연결 필요"
     ],
     "faq": "자주 묻는 질문",
     "qa": [
@@ -204,11 +235,15 @@
       ],
       [
         "어떤 언어를 지원하나요?",
-        "1.1 앱 화면은 영어·한국어·일본어를 지원합니다. 1.2에서는 중국어 간체·번체를 추가합니다. OCR 언어는 앱 화면 언어와 별개이며 Apple Vision과 macOS에 따라 달라집니다."
+        "2.0은 영어·한국어·일본어·중국어 간체·번체·독일어·프랑스어·스페인어·이탈리아어·포르투갈어(브라질) UI를 지원합니다. OCR 언어는 UI 언어와 별개이며 Apple Vision과 macOS에 따라 달라집니다."
       ],
       [
-        "인터넷 연결이 필요한가요?",
-        "문서 OCR와 이미지 처리는 Mac 안에서 실행됩니다. 다운로드·업데이트, 선택적 Apple 결제, 외부 지원 링크에는 인터넷을 사용합니다."
+        "인터넷이 필요한가요?",
+        "문서 OCR과 기본 복원은 Mac에서 처리합니다. 고급 AI 수정, 다운로드·업데이트, 선택적 Apple 결제, 외부 지원 링크는 인터넷을 사용합니다."
+      ],
+      [
+        "고급 AI는 무엇이고 무엇을 보내나요?",
+        "고급 AI는 복잡한 사진 배경을 위한 선택형 복원 모드입니다. 직접 고르고 동의하면 선택한 글자 주변의 이미지 일부, 마스크, App Store 앱 거래 기록을 중계 서버로 보내고, 중계 서버가 이미지를 OpenAI에 전달합니다. PDF 전체, 인식된 텍스트, 파일 이름은 보내지 않습니다. 1회에 매주 무료 5크레딧 중 1크레딧을 쓰며 무료 제공은 임시입니다."
       ],
       [
         "메모리를 많이 사용해요.",
@@ -225,19 +260,36 @@
     ],
     "contact": "도움 요청",
     "contactBody": "GitHub에 버그를 신고하거나 개발자 이메일로 문의하세요. 앱 버전·macOS 버전·Mac 칩·재현 순서·내보내기 형식을 알려주세요. 스크린샷과 샘플 파일의 개인정보는 지워주세요. GitHub 이슈는 공개됩니다.",
-    "privacyIntro": "문서는 Mac 안에서 처리하며 선택적 결제는 Apple 서비스를 사용합니다.",
-    "privacyMeta": "SlideTouch의 온디바이스 문서 처리, 선택적 Apple 결제, 사용자가 지원 요청 시 공유하는 정보에 대한 안내입니다.",
-    "supportPrivacy": "이메일이나 GitHub로 문의하면 직접 작성한 메시지와 첨부 파일이 해당 서비스를 통해 전송됩니다. 보내기 전에 문서의 기밀 정보를 제거하세요. 이는 앱의 온디바이스 문서 처리와 별개입니다."
+    "privacyIntro": "고급 AI를 고르지 않는 한 문서 처리는 Mac 안에서 이루어집니다. 선택적 결제는 Apple 서비스를 이용합니다.",
+    "privacyMeta": "SlideTouch는 문서를 Mac에서 처리합니다. 선택형 고급 AI 수정이 보내는 정보, Apple 결제, 지원 문의 시 공유되는 정보를 안내합니다.",
+    "supportPrivacy": "이메일이나 GitHub로 문의하면 직접 작성한 메시지와 첨부 파일이 해당 서비스를 통해 전송됩니다. 보내기 전에 문서의 기밀 정보를 제거하세요. 이는 앱의 온디바이스 문서 처리와 별개입니다.",
+    "released12": "1.2.0 · 출시됨",
+    "v2": [
+      "고급 AI 수정(선택): 복잡한 사진 배경 위의 글자를 OpenAI 이미지 모델로 다시 그립니다. 고급 AI를 고르고 동의했을 때만 선택한 수정 영역만 전송됩니다.",
+      "출시 기념: 매주 고급 AI 5크레딧 무료(1회 1크레딧, 매주 월요일 UTC 0시 초기화). 무료 제공은 임시이며 바뀌거나 종료될 수 있습니다.",
+      "UI 언어 추가: 독일어, 프랑스어, 스페인어, 이탈리아어, 포르투갈어(브라질).",
+      "첫 실행 시 시스템 언어에 맞춰 OCR 언어를 고릅니다. 핀란드어·힌디어·마라티어 인식을 추가했습니다.",
+      "macOS 27 이상, Apple Silicon Mac이 필요합니다."
+    ],
+    "cloudPrivacy": [
+      "고급 AI(선택, 2.0): 고급 AI를 고르고 동의했을 때만, 선택 영역 주변의 이미지 일부와 다시 그릴 영역의 마스크, App Store 앱 거래 기록을 중계 서버(slidetouch-cloud.foundby.kr, Cloudflare)로 보냅니다. 중계 서버는 Apple 서명으로 기록을 검증하고, 주간 한도를 지키기 위해 거래 ID의 키 해시·해당 주·사용 횟수만 보관하며, 이미지와 마스크를 OpenAI에 전달합니다. 문서 전체, 인식된 텍스트, 파일 이름은 보내지 않습니다. 중계 서버는 이미지나 IP 주소를 저장하거나 기록하지 않습니다.",
+      "OpenAI는 API 약관과 개인정보 처리방침에 따라 이미지를 처리하며, 악용 감시를 위해 API 데이터를 제한된 기간 보관할 수 있습니다. 기본적으로 API 데이터를 모델 학습에 쓰지 않습니다. 받은 이미지는 검토용으로 표시되며 직접 적용할 때만 반영됩니다. 아무것도 보내지 않는 기기 내 복원은 계속 쓸 수 있습니다."
+    ],
+    "aiCaption": "실제 엔진 결과로 만든 스토어 이미지 · 2.0",
+    "aiCard": [
+      "어려운 사진은 고급 AI로",
+      "복잡한 사진 배경은 비교·보정 창에서 고급 AI를 고르세요. OpenAI 이미지 모델이 선택 영역을 다시 그리며 보통 1~2분 걸립니다. 출시 기간에는 매주 5크레딧이 무료이고, 기기 내 복원은 계속 무료·무제한입니다."
+    ]
   },
   "ja": {
     "releases": "リリースノート",
     "features": "機能",
     "support": "サポート",
     "history": "アップデートとバージョン履歴",
-    "checked": "2026年9月13日 状態確認",
-    "pending": "1.2.0 · 審査待ち",
+    "checked": "2026年11月29日 状態確認",
+    "pending": "2.0.0 · 審査提出済み",
     "available": "1.1.0 · リリース済み",
-    "status": "1.1.0はリリース済みです。1.2.0は2026年9月13日に提出し、App Reviewの審査待ちです。サイトの1.2デモは提出版の画面です。これらの変更はリリース後に利用できます。",
+    "status": "1.2.0はApp Storeで入手できます。高度なAI修正と5つの表示言語を加えた2.0.0は2026年11月29日に審査へ提出し、承認後に提供されます。",
     "releaseLink": "バージョン別の変更を見る",
     "store": "App Storeで見る",
     "new": [
@@ -279,6 +331,10 @@
       [
         "必要な形式で書き出し",
         "編集したPDF、PNG/JPEG画像、MP4スライドショー、GIFを保存できます。1.2ではファイルメニューのPDF書き出し、またはCommand-Shift-Eを使えます。編集中のテキストは先に確定してください。"
+      ],
+      [
+        "難しい写真は高度なAIで",
+        "複雑な写真の背景は、比較・調整画面で高度なAIを選びます。OpenAIの画像モデルが選択範囲を描き直し、通常1〜2分かかります。リリース期間中は毎週5クレジット無料で、デバイス上の復元は引き続き無料・無制限です。"
       ]
     ],
     "legacy": "以前のバージョンの画面です。1.2ではツールバーと名称が異なります。",
@@ -291,9 +347,10 @@
     "demo": "5言語で1.2の編集手順を見る",
     "requirements": "システム要件",
     "req": [
-      "macOS 15.1以降",
-      "Apple Silicon Mac（M1以降）。Intel Macは非対応",
-      "8GB以上のメモリを推奨"
+      "macOS 27以降",
+      "Appleシリコン搭載Mac（M1以降）。Intel Macは非対応",
+      "8GB以上のメモリを推奨",
+      "高度なAI修正にはインターネット接続が必要"
     ],
     "faq": "よくある質問",
     "qa": [
@@ -319,11 +376,15 @@
       ],
       [
         "対応言語は？",
-        "1.1の画面は英語・韓国語・日本語に対応しています。1.2で中国語の簡体字・繁体字を追加します。OCR言語は画面の言語とは別で、Apple VisionとmacOSに依存します。"
+        "2.0の表示言語は英語、韓国語、日本語、中国語（簡体字・繁体字）、ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語（ブラジル）です。OCR言語は表示言語とは別で、Apple VisionとmacOSに依存します。"
       ],
       [
         "インターネットは必要ですか？",
-        "文書のOCRと画像処理はMac内で行います。ダウンロード・更新、任意のApple決済、外部サポートリンクにはインターネットを使います。"
+        "文書のOCRと通常の復元はMac上で行います。高度なAI修正、ダウンロード・アップデート、任意のApple購入、外部サポートリンクはインターネットを使います。"
+      ],
+      [
+        "高度なAIとは？何が送信されますか？",
+        "高度なAIは複雑な写真背景のための任意の復元モードです。選んで同意すると、選択した文字周辺の画像の一部、マスク、App Storeのアプリ取引記録を中継サーバーへ送り、中継サーバーが画像をOpenAIに渡します。PDF全体、認識したテキスト、ファイル名は送信しません。1回ごとに毎週の無料5クレジットから1クレジットを使い、無料提供は一時的です。"
       ],
       [
         "メモリ使用量が多いです。",
@@ -340,8 +401,25 @@
     ],
     "contact": "お問い合わせ",
     "contactBody": "GitHubで不具合を報告するか、開発者にメールしてください。アプリとmacOSのバージョン、Macのチップ、再現手順、書き出し形式をお知らせください。画像やサンプルから個人情報を削除してください。GitHubのIssueは公開されます。",
-    "privacyIntro": "文書はMac内で処理し、任意の購入にはAppleのサービスを使います。",
-    "privacyMeta": "SlideTouchのオンデバイス文書処理、任意のApple決済、サポートへの情報共有について。",
-    "supportPrivacy": "メールやGitHubでお問い合わせいただくと、送信したメッセージや添付ファイルはそのサービスを通じて転送されます。送信前に文書の機密情報を削除してください。これはアプリのオンデバイス文書処理とは別です。"
+    "privacyIntro": "高度なAIを選ばない限り、文書の処理はMac上で行われます。任意の購入はAppleのサービスを使います。",
+    "privacyMeta": "SlideTouchは文書をMac上で処理します。任意の高度なAI修正で送信される情報、Appleでの購入、サポートで共有する情報について説明します。",
+    "supportPrivacy": "メールやGitHubでお問い合わせいただくと、送信したメッセージや添付ファイルはそのサービスを通じて転送されます。送信前に文書の機密情報を削除してください。これはアプリのオンデバイス文書処理とは別です。",
+    "released12": "1.2.0 · リリース済み",
+    "v2": [
+      "高度なAI修正（任意）：複雑な写真背景の文字をOpenAIの画像モデルで描き直します。高度なAIを選んで同意したときだけ、選んだ編集範囲のみを送信します。",
+      "リリース記念：高度なAIを毎週5クレジット無料（1回1クレジット、毎週月曜UTC 0時にリセット）。無料提供は一時的で、変更または終了する場合があります。",
+      "表示言語を追加：ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語（ブラジル）。",
+      "初回起動時、システム言語に合わせてOCR言語を選びます。フィンランド語・ヒンディー語・マラーティー語の認識に対応しました。",
+      "macOS 27以降とAppleシリコン搭載Macが必要です。"
+    ],
+    "cloudPrivacy": [
+      "高度なAI（任意、2.0）：高度なAIを選んで同意したときだけ、選択範囲周辺の画像の一部、描き直す範囲のマスク、App Storeのアプリ取引記録を中継サーバー（slidetouch-cloud.foundby.kr、Cloudflare）へ送信します。中継サーバーはAppleの署名で記録を検証し、週ごとの上限を守るため取引IDの鍵付きハッシュ・対象週・利用回数のみを保持し、画像とマスクをOpenAIへ渡します。文書全体、認識したテキスト、ファイル名は送信しません。中継サーバーは画像やIPアドレスを保存・記録しません。",
+      "OpenAIはAPI利用規約とプライバシーポリシーに従って画像を処理し、不正利用の監視のためAPIデータを一定期間保持する場合があります。既定ではAPIデータをモデルの学習に使用しません。返された画像は確認用に表示され、適用を選んだときだけ反映されます。何も送信しないデバイス上の復元も引き続き使えます。"
+    ],
+    "aiCaption": "実際のエンジン出力で作成したストア画像 · 2.0",
+    "aiCard": [
+      "難しい写真は高度なAIで",
+      "複雑な写真の背景は、比較・調整画面で高度なAIを選びます。OpenAIの画像モデルが選択範囲を描き直し、通常1〜2分かかります。リリース期間中は毎週5クレジット無料で、デバイス上の復元は引き続き無料・無制限です。"
+    ]
   }
 }

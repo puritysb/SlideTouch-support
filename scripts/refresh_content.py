@@ -39,15 +39,15 @@ for locale, c in CONTENT.items():
     media = prefix + 'media/1.2/'
     release = f'<section class="releases"><div class="container"><div class="section-header"><h1>{e(c["releases"])}</h1>{paragraph(c["history"])}</div>'
     release += f'<p class="fineprint">{e(c["checked"])}</p>{paragraph(c["status"])}'
-    for version, title, body in [('1.2.0', c['pending'], bullets(c['new'])), ('1.1.0', c['available'], bullets(c['old'])), ('1.0', '1.0 · 2026-02-11', paragraph(c['initial']))]:
+    for version, title, body in [('2.0.0', c['pending'], bullets(c['v2'])), ('1.2.0', c['released12'], bullets(c['new'])), ('1.1.0', c['available'], bullets(c['old'])), ('1.0', '1.0 · 2026-02-11', paragraph(c['initial']))]:
         release += f'<article class="release-entry" id="v{version}"><div class="release-header"><h2 class="release-version">{e(title)}</h2></div>{body}</article>'
     release += f'<a class="primary" href="https://apps.apple.com/app/id6758996914">{e(c["store"])} ↗</a></div></section>'
     write_page(base / 'releases.html', release, c['history'] + '. ' + c['status'])
 
     features = f'<section class="features-detail"><div class="container"><div class="section-header"><h1>{e(c["features"])}</h1>{paragraph(c["featureIntro"])}</div>{status(c)}'
-    images = [media + locale + '-poster.jpg', media + locale + '-app-compare.jpg', prefix + f'screenshots/feature-richtext-{locale}.jpg', prefix + f'screenshots/feature-select-{locale}.jpg', prefix + f'screenshots/feature-edit-{locale}.jpg', prefix + f'screenshots/feature-export-1-{locale}.jpg']
+    images = [media + locale + '-poster.jpg', media + locale + '-app-compare.jpg', prefix + f'screenshots/feature-richtext-{locale}.jpg', prefix + f'screenshots/feature-select-{locale}.jpg', prefix + f'screenshots/feature-edit-{locale}.jpg', prefix + f'screenshots/feature-export-1-{locale}.jpg', prefix + f'media/2.0/{locale}-ai.jpg']
     for i, ((title, body), src) in enumerate(zip(c['cards'], images)):
-        caption = c['current'] if i < 2 else c['legacy']
+        caption = c['aiCaption'] if i == 6 else c['current'] if i < 2 else c['legacy']
         features += f'<article class="feature-detail-item"><div class="feature-detail-text"><span class="feature-number">{i+1:02}</span><h2>{e(title)}</h2>{paragraph(body)}</div><figure><a class="feature-detail-visual" href="{src}"><img src="{src}" alt="{e(title)}" loading="lazy"></a><figcaption class="fineprint">{e(caption)}</figcaption></figure></article>'
     features += '</div></section>'
     features += f'<section class="proof-section" id="text-edit-example"><div class="container"><h2>{e(c["proof"])}</h2>{paragraph(c["proofIntro"])}<div class="content-proof">'
@@ -66,8 +66,10 @@ for locale, c in CONTENT.items():
     path = base / 'privacy.html'
     old = path.read_text()
     section = re.search(r'<section class="page">.*?</section>', old, re.S)[0]
-    section = re.sub(r'<p data-support-privacy>.*?</p>', '', section, flags=re.S)
-    section = re.sub(r'</div>\s*</div>\s*</section>', lambda m: f'<p data-support-privacy>{e(c["supportPrivacy"])}</p></div></div></section>', section)
+    section = re.sub(r'<p data-(?:support|cloud)-privacy>.*?</p>', '', section, flags=re.S)
+    section = re.sub(r'(<h1>[^<]*</h1>\s*<p>)\d{4}-\d{2}-\d{2}', r'\g<1>2026-11-29', section)
+    cloud = ''.join(f'<p data-cloud-privacy>{e(t)}</p>' for t in c['cloudPrivacy'])
+    section = re.sub(r'</div>\s*</div>\s*</section>', lambda m: cloud + f'<p data-support-privacy>{e(c["supportPrivacy"])}</p></div></div></section>', section)
     # Existing privacy pages use a compact section; require the insertion to succeed.
     assert 'data-support-privacy' in section, path
     write_page(path, section, c['privacyMeta'])
